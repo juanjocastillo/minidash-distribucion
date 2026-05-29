@@ -1,0 +1,11 @@
+{
+  "api_key": "",
+  "channel_id": "",
+  "video_id": "",
+  "check_interval_min": 5,
+  "view_mode": 1,
+  "mode2_switch_sec": 10,
+  "mode3_target": "channel",
+  "serial_port": "COM5",
+  "baudrate": 115200
+}

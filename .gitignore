@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# PlatformIO
+firmware/.pio/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
